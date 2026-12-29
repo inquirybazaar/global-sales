@@ -56,6 +56,7 @@ export default function Hero() {
                                     src={slide.desktop}
                                     alt={slide.alt}
                                     fill
+                                    unoptimized
                                     priority={index === 0}
                                     sizes="100vw"
                                     className="object-cover"
