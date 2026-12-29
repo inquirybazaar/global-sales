@@ -3,6 +3,7 @@
 
 import { useEffect, useState } from "react";
 import { FaWhatsapp } from "react-icons/fa6";
+import { usePathname } from "next/navigation";
 
 const LINKS = [
     { label: "Home", href: "/" },
@@ -51,6 +52,13 @@ export default function Navbar({
     contactHref = "/contact-us",
 }) {
     const [open, setOpen] = useState(false);
+    const pathname = usePathname();
+    const [scrolled, setScrolled] = useState(false);
+    const isWhiteTextPage = ["/about-us", "/contact-us"].includes(pathname);
+
+    const navTextColor = isWhiteTextPage && !scrolled
+        ? "text-white!"
+        : "text-[#0A3447]!";
 
     useEffect(() => {
         const handleEscape = (e) => {
@@ -61,8 +69,6 @@ export default function Navbar({
 
         return () => window.removeEventListener("keydown", handleEscape);
     }, []);
-
-    const [scrolled, setScrolled] = useState(false);
 
     useEffect(() => {
         const handleScroll = () => {
@@ -118,9 +124,9 @@ export default function Navbar({
 
                                 <a
                                     href={link.href}
-                                    className={`relative whitespace-nowrap text-[13px] font-medium transition-colors duration-300 hover:text-[#B94813] xl:text-[14px] ${index === 0
-                                        ? "text-[#B94813]"
-                                        : "text-[#0A3447]"
+                                    className={`relative whitespace-nowrap text-[13px] font-medium transition-colors duration-300 hover:text-[#B94813] xl:text-[14px] ${index === 0 && !isWhiteTextPage
+                                        ? "text-[#B94813]!"
+                                        : navTextColor
                                         }`}
                                 >
                                     {link.label}
@@ -134,7 +140,6 @@ export default function Navbar({
                         ))}
 
                     </ul>
-
                 </div>
 
                 {/* RIGHT CONTACT PANEL */}

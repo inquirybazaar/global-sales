@@ -196,7 +196,7 @@ export default function Testimonials() {
                         >
                             {REVIEWS.map((review, index) => (
                                 <SwiperSlide key={index} className="!h-auto">
-                                    <article className="relative flex h-full min-h-[360px] flex-col overflow-hidden rounded-[22px] bg-[#004522] p-5 text-white sm:min-h-[400px] sm:p-6 lg:min-h-[490px] lg:p-7">
+                                    <article className="relative flex h-full flex-col overflow-hidden rounded-[22px] bg-[#004522] p-5 text-white sm:p-6 lg:p-7">
 
                                         {/* Decorative leaf-like circles */}
                                         <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full border border-white/[0.06]" />

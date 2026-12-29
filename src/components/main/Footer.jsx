@@ -69,9 +69,7 @@ export default function Footer() {
     };
 
     return (
-        <footer className="relative overflow-hidden bg-[#EEF3EC] pt-24 sm:pt-28">
-            <div className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#076B15]/10 blur-[100px]" />
-            <div className="pointer-events-none absolute -bottom-32 -left-20 h-80 w-80 rounded-full bg-[#B94813]/10 blur-[100px]" />
+        <footer className="relative overflow-hidden bg-[#fff] pt-24 sm:pt-28">
             {/* Main footer background */}
             <div className="relative bg-[#153D35] text-white">
 
