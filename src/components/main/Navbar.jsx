@@ -4,6 +4,7 @@
 import { useEffect, useState } from "react";
 import { FaWhatsapp } from "react-icons/fa6";
 import { usePathname } from "next/navigation";
+import Link from "next/link";
 
 const LINKS = [
     { label: "Home", href: "/" },
@@ -54,7 +55,7 @@ export default function Navbar({
     const [open, setOpen] = useState(false);
     const pathname = usePathname();
     const [scrolled, setScrolled] = useState(false);
-    const isWhiteTextPage = ["/about-us", "/contact-us"].includes(pathname);
+    const isWhiteTextPage = ["/about-us", "/contact-us", "/our-products"].includes(pathname);
 
     const navTextColor = isWhiteTextPage && !scrolled
         ? "text-white!"
@@ -150,12 +151,12 @@ export default function Navbar({
                     <div className="flex h-[68px] items-center gap-2 rounded-br-[25px] bg-[#FDFCFA] pl-2 pr-3 lg:h-[74px] lg:rounded-br-[30px] lg:pl-1 lg:pr-5 xl:gap-[10px] xl:pr-7">
 
                         {/* DESKTOP CONTACT */}
-                        <a
+                        <Link
                             href={contactHref}
                             className="hidden h-[43px] items-center justify-center rounded-full bg-orange-600 px-4 text-[15px] font-bold text-white! transition-all duration-300 hover:bg-orange-700 xl:px-8 lg:flex"
                         >
-                            Contact Us
-                        </a>
+                            Bulk Inquiry
+                        </Link>
 
                         {/* ARROW CIRCLE */}
                         <a
