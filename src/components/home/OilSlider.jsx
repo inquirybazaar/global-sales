@@ -138,6 +138,7 @@ export default function OilSlider() {
                                         src={product.image}
                                         alt={`${product.name} hydraulic oil`}
                                         width={500}
+                                        unoptimized
                                         height={500}
                                         className="relative z-10 h-[90%] w-full object-contain transition-transform duration-700 group-hover:scale-110"
                                     />
