@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { FaWhatsapp } from "react-icons/fa6";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
+import EnquiryPopup from "./EnquiryPopup";
 
 const LINKS = [
     { label: "Home", href: "/" },
@@ -53,6 +54,7 @@ export default function Navbar({
     contactHref = "/contact-us",
 }) {
     const [open, setOpen] = useState(false);
+    const [openPopup, setOpenPopup] = useState(false);
     const pathname = usePathname();
     const [scrolled, setScrolled] = useState(false);
     const isWhiteTextPage = [
@@ -159,12 +161,11 @@ export default function Navbar({
                     <div className="flex h-[68px] items-center gap-2 rounded-br-[25px] bg-[#FDFCFA] pl-2 pr-3 lg:h-[74px] lg:rounded-br-[30px] lg:pl-1 lg:pr-5 xl:gap-[10px] xl:pr-7">
 
                         {/* DESKTOP CONTACT */}
-                        <Link
-                            href={contactHref}
+                        <button onClick={() => setOpenPopup(true)}
                             className="hidden h-[43px] items-center justify-center rounded-full bg-orange-600 px-4 text-[15px] font-bold text-white! transition-all duration-300 hover:bg-orange-700 xl:px-8 lg:flex"
                         >
                             Bulk Inquiry
-                        </Link>
+                        </button>
 
                         {/* ARROW CIRCLE */}
                         <a
@@ -230,6 +231,8 @@ export default function Navbar({
 
                 </div>
             )}
+
+            <EnquiryPopup isOpen={openPopup} closePopup={() => setOpenPopup(false)} />
         </header>
     );
 }

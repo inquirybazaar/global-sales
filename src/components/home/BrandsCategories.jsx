@@ -17,7 +17,7 @@ const CATEGORIES = [
         image: "/products/6.webp",
         color: "#E7EEDC",
         description: "Reliable lubrication for industrial gear systems.",
-        href: "/categories/industrial-gear-oil",
+        href: "/our-products",
     },
     {
         id: "turbine",
@@ -25,7 +25,7 @@ const CATEGORIES = [
         image: "/products/6.webp",
         color: "#E8E9D8",
         description: "Performance lubrication for turbine applications.",
-        href: "/categories/turbine-oil",
+        href: "/our-products",
     },
     {
         id: "hydraulic",
@@ -33,7 +33,7 @@ const CATEGORIES = [
         image: "/products/6.webp",
         color: "#DCE9E9",
         description: "Dependable protection for hydraulic systems.",
-        href: "/categories/hydraulic-circulating-oil",
+        href: "/our-products",
     },
     {
         id: "antiwear",
@@ -41,7 +41,7 @@ const CATEGORIES = [
         image: "/products/6.webp",
         color: "#F1E2D1",
         description: "Designed for demanding hydraulic equipment.",
-        href: "/categories/anti-wear-hydraulic-oil",
+        href: "/our-products",
     },
     {
         id: "compressor",
@@ -49,7 +49,7 @@ const CATEGORIES = [
         image: "/products/6.webp",
         color: "#E2E8ED",
         description: "Lubrication for industrial compressor systems.",
-        href: "/categories/compressor-oil",
+        href: "/our-products",
     },
     {
         id: "toolway",
@@ -57,7 +57,7 @@ const CATEGORIES = [
         image: "/products/6.webp",
         color: "#E9E2D8",
         description: "Smooth lubrication for machine tool ways.",
-        href: "/categories/tool-way-oil",
+        href: "/our-products",
     },
     {
         id: "cutting",
@@ -65,7 +65,7 @@ const CATEGORIES = [
         image: "/products/6.webp",
         color: "#DDE9DF",
         description: "Lubrication for metalworking operations.",
-        href: "/categories/cutting-oil",
+        href: "/our-products",
     },
     {
         id: "greases",
@@ -73,7 +73,7 @@ const CATEGORIES = [
         image: "/products/6.webp",
         color: "#EAE2D7",
         description: "Lubricating greases for industrial applications.",
-        href: "/categories/greases",
+        href: "/our-products",
     },
     {
         id: "automotive",
@@ -81,7 +81,7 @@ const CATEGORIES = [
         image: "/products/6.webp",
         color: "#E1E7E9",
         description: "Grease solutions for automotive components.",
-        href: "/categories/automotive-grease",
+        href: "/our-products",
     },
 ];
 

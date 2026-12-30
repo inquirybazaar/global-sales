@@ -26,6 +26,7 @@ import {
   ChartNoAxesColumnIncreasing,
   Star,
   Box,
+  PhoneCall,
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { brands } from "@/utils/data";
@@ -462,22 +463,22 @@ export default function ProductDetailPage() {
             {/* CTA BUTTONS */}
             <div className="mt-7 flex flex-wrap gap-3">
               <a
-                href={whatsappLink}
+                href={`tel:${WHATSAPP_NUMBER}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#076B15] px-5 text-xs font-bold text-white! shadow-lg shadow-[#076B15]/15 transition hover:-translate-y-1 hover:bg-[#064D11]"
               >
+                <PhoneCall size={16} />
                 Get a Quote
-                <ArrowRight size={16} />
               </a>
 
               <a
                 href={whatsappLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border-2 border-[#076B15] px-4 text-xs font-bold text-[#076B15] transition hover:bg-[#076B15] hover:text-white!"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border-2 border-[#076B15] px-4 text-xs font-bold text-[#076B15]! transition hover:bg-[#076B15] hover:text-white!"
               >
-                <FaWhatsapp size={17} />
+                <FaWhatsapp size={20} />
                 Enquire on WhatsApp
               </a>
 

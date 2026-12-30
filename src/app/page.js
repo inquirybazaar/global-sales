@@ -4,6 +4,7 @@ import FAQSection from "@/components/home/FAQSection";
 import Hero from "@/components/home/Hero";
 import HowWeWork from "@/components/home/HowWeWork";
 import IndustriesSection from "@/components/home/IndustriesSection";
+import ScrollVideoSection from "@/components/home/IndustryScroll";
 import OilSlider from "@/components/home/OilSlider";
 import StatsMarquee from "@/components/home/StatsMarquee";
 import Testimonials from "@/components/home/Testimonials";
@@ -19,6 +20,7 @@ export default function Home() {
       <IndustriesSection />
       <BrandsCategories />
       <WhyChooseUs />
+      <ScrollVideoSection />
       <HowWeWork />
       <FAQSection />
       <Testimonials />

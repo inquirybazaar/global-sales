@@ -18,7 +18,7 @@ const hydraulicOils = [
         image: "/products/1.webp",
         bg: "#F6DFAE",
         features: ["Anti-Wear", "Stable", "Clean", "Protect"],
-        href: "/products/aw-32",
+        href: "/our-products",
     },
     {
         name: "AW 46",
@@ -26,7 +26,7 @@ const hydraulicOils = [
         image: "/products/2.webp",
         bg: "#DCE9D2",
         features: ["Durable", "Smooth", "Reliable", "Efficient"],
-        href: "/products/aw-46",
+        href: "/our-products",
     },
     {
         name: "AW 68",
@@ -34,7 +34,7 @@ const hydraulicOils = [
         image: "/products/3.webp",
         bg: "#D6E8E9",
         features: ["Powerful", "Stable", "Protect", "Resistant"],
-        href: "/products/aw-68",
+        href: "/our-products",
     },
     {
         name: "HLP 32",
@@ -42,7 +42,7 @@ const hydraulicOils = [
         image: "/products/4.webp",
         bg: "#E9DCEB",
         features: ["Premium", "Smooth", "Clean", "Stable"],
-        href: "/products/hlp-32",
+        href: "/our-products",
     },
     {
         name: "HLP 46",
@@ -50,7 +50,7 @@ const hydraulicOils = [
         image: "/products/5.webp",
         bg: "#F3DCD4",
         features: ["Reliable", "Efficient", "Durable", "Protect"],
-        href: "/products/hlp-46",
+        href: "/our-products",
     },
     // {
     //     name: "HLP 68",
