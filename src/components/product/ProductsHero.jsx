@@ -37,9 +37,9 @@ export default function ProductsHero() {
                         className="inline-flex items-center gap-3 rounded-full bg-[#C5E2A8] py-3 pl-6 pr-3 text-xs font-bold text-[#153D43] transition hover:bg-white"
                     >
                         Explore Brands
-                        <span className="grid h-8 w-8 place-items-center rounded-full bg-[#076B15] text-white">
-                            <ArrowDown size={16} />
-                        </span>
+                        {/* <span className="grid h-8 w-8 place-items-center rounded-full bg-[#076B15] text-white"> */}
+                            <ArrowDown size={18} />
+                        {/* </span> */}
                     </Link>
 
                     <Link

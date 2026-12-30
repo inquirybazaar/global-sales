@@ -55,7 +55,14 @@ export default function Navbar({
     const [open, setOpen] = useState(false);
     const pathname = usePathname();
     const [scrolled, setScrolled] = useState(false);
-    const isWhiteTextPage = ["/about-us", "/contact-us", "/our-products"].includes(pathname);
+    const isWhiteTextPage = [
+        "/about-us",
+        "/contact-us",
+        "/our-products",
+    ].includes(pathname) || (
+            pathname !== "/" &&
+            pathname.split("/").filter(Boolean).length === 1
+        );
 
     const navTextColor = isWhiteTextPage && !scrolled
         ? "text-white!"

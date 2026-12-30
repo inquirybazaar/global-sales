@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import { MessageCircle, X, ArrowUpRight, ShieldCheck, Gauge, Award } from "lucide-react";
 import { brands } from "@/utils/data";
 import { FaWhatsapp } from "react-icons/fa";
+import Link from "next/link";
 
 const WHATSAPP_NUMBER = "919999999999"; // Replace with your WhatsApp number
 
@@ -91,9 +92,7 @@ export default function ProductsGrid({
                 {/* Products Grid */}
                 <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4 lg:gap-6">
                     {filteredProducts.map((product, index) => (
-
-                        <article
-                            key={`${product.brand}-${product.category}-${product.name}-${index}`}
+                        <Link href={`/${product?.slug}`}
                             className="group relative isolate aspect-[4/4] min-w-0 overflow-hidden rounded-2xl bg-[#153D43] shadow-md transition-all duration-500 hover:-translate-y-1 hover:shadow-xl"
                         >
                             {/* Full Background Product Image */}
@@ -180,8 +179,7 @@ export default function ProductsGrid({
                                     </a>
                                 </div>
                             </div>
-                        </article>
-
+                        </Link>
                     ))}
                 </div>
 
