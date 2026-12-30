@@ -225,7 +225,7 @@ export default function Footer() {
                                 </span>
 
                                 <a
-                                    href="https://wa.me/91XXXXXXXXXX"
+                                    href="https://wa.me/917982497500"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="mt-1 block text-[11px] font-bold text-white transition hover:text-[#C5E2A8]"

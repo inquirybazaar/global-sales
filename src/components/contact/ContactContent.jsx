@@ -16,21 +16,21 @@ const CONTACTS = [
     {
         icon: Phone,
         title: "Call Us",
-        value: "+91 XXXXX XXXXX",
+        value: "+91 79824 97500",
         description: "Speak with our team for product enquiries.",
-        href: "tel:+91XXXXXXXXXX",
+        href: "tel:+917982497500",
     },
     {
         icon: Mail,
         title: "Email Us",
-        value: "info@yourdomain.com",
+        value: "globalsalesindia8@gmail.com",
         description: "Send us your questions and requirements.",
-        href: "mailto:info@yourdomain.com",
+        href: "mailto:globalsalesindia8@gmail.com",
     },
     {
         icon: MapPin,
         title: "Visit Us",
-        value: "New Delhi, India",
+        value: "Khasra no. 50/15, min 0-14 and 50/6 Pehlad pur banger, New Delhi, Delhi - 110042, India",
         description: "Connect with our team at our business location.",
         href: "#location",
     },
@@ -184,7 +184,7 @@ export default function ContactContent() {
                             <div className="h-[240px] overflow-hidden rounded-2xl border border-[#153D43]/10 bg-[#E8ECE5] sm:h-[290px]">
                                 <iframe
                                     title="Global Sales location map"
-                                    src="https://www.google.com/maps?q=New+Delhi,India&output=embed"
+                                    src="https://www.google.com/maps?q=Khasra+no.+50%2F15,+min+0-14+and+50%2F6+Pehlad+pur+banger,+New+Delhi,+Delhi+-+110042,+India&output=embed"
                                     width="100%"
                                     height="100%"
                                     style={{ border: 0 }}

@@ -30,7 +30,7 @@ import {
 import { FaWhatsapp } from "react-icons/fa";
 import { brands } from "@/utils/data";
 
-const WHATSAPP_NUMBER = "918750501570";
+const WHATSAPP_NUMBER = "917982497500";
 
 const tabs = [
   { id: "overview", name: "Overview", icon: Box },

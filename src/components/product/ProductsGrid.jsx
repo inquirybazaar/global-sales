@@ -7,7 +7,7 @@ import { brands } from "@/utils/data";
 import { FaWhatsapp } from "react-icons/fa";
 import Link from "next/link";
 
-const WHATSAPP_NUMBER = "919999999999"; // Replace with your WhatsApp number
+const WHATSAPP_NUMBER = "917982497500";
 
 const STATIC_SPECS = [
     { icon: ShieldCheck, label: "Quality Assured", value: "Premium Grade" },

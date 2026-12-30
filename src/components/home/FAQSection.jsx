@@ -83,8 +83,8 @@ const SOCIALS = [
 ];
 
 // Replace with your actual business contact details.
-const PHONE_NUMBER = "91XXXXXXXXXX";
-const DISPLAY_NUMBER = "+91 XXXXX XXXXX";
+const PHONE_NUMBER = "917982497500";
+const DISPLAY_NUMBER = "+91 79824 97500";
 
 export default function FAQSection() {
     const [active, setActive] = useState(0);
