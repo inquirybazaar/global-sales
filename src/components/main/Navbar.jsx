@@ -56,6 +56,7 @@ export default function Navbar({
     const pathname = usePathname();
     const [scrolled, setScrolled] = useState(false);
     const isWhiteTextPage = [
+        "/",
         "/about-us",
         "/contact-us",
         "/our-products",

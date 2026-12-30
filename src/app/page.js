@@ -5,6 +5,7 @@ import Hero from "@/components/home/Hero";
 import HowWeWork from "@/components/home/HowWeWork";
 import IndustriesSection from "@/components/home/IndustriesSection";
 import OilSlider from "@/components/home/OilSlider";
+import StatsMarquee from "@/components/home/StatsMarquee";
 import Testimonials from "@/components/home/Testimonials";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
 
@@ -13,10 +14,11 @@ export default function Home() {
     <>
       <Hero />
       <AboutSection />
+      <StatsMarquee />
       <OilSlider />
       <IndustriesSection />
-      <WhyChooseUs />
       <BrandsCategories />
+      <WhyChooseUs />
       <HowWeWork />
       <FAQSection />
       <Testimonials />
