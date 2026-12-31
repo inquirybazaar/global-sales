@@ -48,14 +48,13 @@ function ArrowIcon() {
     );
 }
 
-export default function Navbar({
-    links = LINKS,
-    logoSrc = "/logo.jpeg",
-    contactHref = "/contact-us",
-}) {
+export default function Navbar({ links = LINKS, logoSrc = "/logo.jpeg", contactHref = "/contact-us", }) {
     const [open, setOpen] = useState(false);
     const [openPopup, setOpenPopup] = useState(false);
     const pathname = usePathname();
+    if (pathname.startsWith("/admin")) {
+        return null; // Don't render the navbar on admin or dashboard pages
+    }
     const [scrolled, setScrolled] = useState(false);
     const isWhiteTextPage = [
         "/",

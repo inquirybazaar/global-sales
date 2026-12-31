@@ -11,6 +11,7 @@ import {
     FaWhatsapp,
 } from "react-icons/fa6";
 import { ArrowUpRight, Send } from "lucide-react";
+import { usePathname } from "next/navigation";
 
 const FOOTER_GROUPS = [
     {
@@ -60,6 +61,11 @@ const SOCIAL_LINKS = [
 
 export default function Footer() {
     const [email, setEmail] = useState("");
+    const pathname = usePathname();
+
+    if (pathname.startsWith("/admin")) {
+        return null; // Don't render the navbar on admin or dashboard pages
+    }
 
     const handleSubmit = (e) => {
         e.preventDefault();
