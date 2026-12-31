@@ -46,7 +46,7 @@ export default function BrandsCategories() {
 
     return (
         <section aria-labelledby="brands-heading" className="bg-[#F3F1EA] py-12 text-[#153D43] md:py-16">
-            <div className="mx-auto flex max-w-[1500px] flex-col gap-8 px-5 sm:px-8 lg:flex-row lg:items-start lg:px-12">
+            <div className="mx-auto flex max-w-[1500px] flex-col gap-8 px-4 sm:px-8 lg:flex-row lg:items-start lg:px-12">
                 {/* Brand list: sideways scroll on phones, sidebar on desktop */}
                 <div className="min-w-0 lg:sticky lg:top-24 lg:w-64 lg:shrink-0">
                     <h2 id="brands-heading" className="mb-4 text-2xl font-extrabold leading-tight">

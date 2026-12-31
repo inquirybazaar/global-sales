@@ -22,7 +22,7 @@ const TYPE_SPEED = 60; // milliseconds per letter
 const slides = [
     {
         desktop: "/hero-banner.webp",
-        mobile: "/images/hero-mobile-1.webp",
+        mobile: "/hero-banner.webp",
         alt: "Global Sales Lubricants",
         heading: ["Global Sales", "Lubricants"],
         description:
@@ -30,7 +30,7 @@ const slides = [
     },
     {
         desktop: "/hero-banner2.webp",
-        mobile: "/images/hero-mobile-1.webp",
+        mobile: "/hero-banner2.webp",
         alt: "Lubricant solutions for your business",
         heading: ["Lubricant", "Solutions"],
         description: "Find the right lubricant for your business.",

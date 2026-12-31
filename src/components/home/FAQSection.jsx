@@ -95,7 +95,7 @@ export default function FAQSection() {
             <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-[#076B15]/10 blur-[110px]" />
             <div className="pointer-events-none absolute -right-40 bottom-10 h-80 w-80 rounded-full bg-[#B94813]/10 blur-[110px]" />
 
-            <div className="relative mx-auto max-w-[1450px] px-5 sm:px-8 lg:px-12">
+            <div className="relative mx-auto max-w-[1450px] px-4 sm:px-8 lg:px-12">
                 {/* Section heading */}
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}

@@ -65,7 +65,7 @@ const hydraulicOils = [
 export default function OilSlider() {
     return (
         <section className="overflow-hidden border-y border-gray-300 bg-[#FDFCFA] py-10 md:py-14">
-            <div className="mx-auto max-w-[1440px] px-5 md:px-10">
+            <div className="mx-auto max-w-[1440px] px-4 md:px-10">
 
                 {/* Section Heading */}
                 <div className="mb-8 flex items-end justify-between gap-5">
@@ -101,12 +101,12 @@ export default function OilSlider() {
                         prevEl: ".hydraulic-prev",
                         nextEl: ".hydraulic-next",
                     }}
-                    spaceBetween={18}
+                    spaceBetween={10}
                     slidesPerView={2}
                     breakpoints={{
                         640: {
                             slidesPerView: 2,
-                            spaceBetween: 22,
+                            spaceBetween: 10,
                         },
                         1024: {
                             slidesPerView: 3,
@@ -143,13 +143,13 @@ export default function OilSlider() {
                                         className="relative z-10 h-[90%] w-full object-contain transition-transform duration-700 group-hover:scale-110"
                                     />
 
-                                    <span className="absolute left-4 top-4 z-20 rounded-full bg-white/70 px-3 py-1 text-[9px] font-bold uppercase tracking-wider text-[#0E4A63] backdrop-blur-md md:left-6 md:top-6 md:text-[10px]">
+                                    <span className="absolute sm:block hidden left-4 top-4 z-20 rounded-full bg-white/70 px-3 py-1 text-[9px] font-bold uppercase tracking-wider text-[#0E4A63] backdrop-blur-md md:left-6 md:top-6 md:text-[10px]">
                                         Hydraulic Oil
                                     </span>
                                 </div>
 
                                 {/* Four Features */}
-                                <div className="mt-4 flex flex-wrap justify-center gap-1.5 md:gap-2">
+                                <div className="mt-4 flex flex-wrap justify-center gap-1 md:gap-2">
                                     {product.features.map((feature) => (
                                         <span
                                             key={feature}
@@ -166,16 +166,18 @@ export default function OilSlider() {
                                         <h3 className="text-lg font-extrabold text-[#153D43] md:text-2xl">
                                             {product.name}
                                         </h3>
-                                        <p className="mt-1 text-[10px] leading-4 text-gray-500 md:text-xs">
+                                        <p className="sm:block hidden mt-1 text-[10px] leading-4 text-gray-500 md:text-xs">
                                             {product.subtitle}
                                         </p>
                                     </div>
 
                                     <Link
                                         href={product.href}
-                                        className="flex shrink-0 items-center gap-1 rounded-full bg-[#0E4A63] px-3 py-2 text-[10px] font-semibold text-white! transition hover:bg-[#076B15] md:px-5 md:py-3 md:text-xs"
+                                        className="flex shrink-0 items-center gap-1 rounded-full bg-[#0E4A63] sm:px-3 px-2 py-2 text-[10px] font-semibold text-white! transition hover:bg-[#076B15] md:px-5 md:py-3 md:text-xs"
                                     >
-                                        View
+                                        <span className="sm:block hidden">
+                                            View
+                                        </span>
                                         <ArrowUpRight size={14} />
                                     </Link>
                                 </div>

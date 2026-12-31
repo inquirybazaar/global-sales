@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 
-export default function AboutHero() {
+export default function  AboutHero() {
     return (
         <section className="relative isolate flex min-h-[540px] w-full items-center justify-center overflow-hidden bg-[#153D43] sm:min-h-[620px] lg:min-h-[720px]">
 

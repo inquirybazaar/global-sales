@@ -60,7 +60,7 @@ export default function BestSeller() {
     return (
         <MotionConfig reducedMotion="user">
             <section aria-labelledby="bestseller-heading" className="bg-white py-12 text-[#153D43] md:py-16">
-                <div className="mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-12">
+                <div className="mx-auto max-w-[1500px] px-4 sm:px-8 lg:px-12">
                     <div className="mb-8 flex items-end justify-between gap-4">
                         <h2 id="bestseller-heading" className="text-3xl font-extrabold leading-tight md:text-5xl">
                             Best-selling lubricants
@@ -91,7 +91,7 @@ export default function BestSeller() {
                                     className={`transition-[width] duration-700 ease-[cubic-bezier(0.65,0,0.35,1)] motion-reduce:transition-none ${open ? "!w-[88%] sm:!w-[600px]" : "!w-[190px] md:!w-[220px]"
                                         }`}
                                 >
-                                    <article className="relative h-[580px] overflow-hidden rounded-3xl sm:h-[520px]" style={{ backgroundColor: p.tint }}>
+                                    <article className="relative h-[500px] overflow-hidden rounded-3xl sm:h-[520px]" style={{ backgroundColor: p.tint }}>
                                         {!open && (
                                             <button
                                                 type="button"

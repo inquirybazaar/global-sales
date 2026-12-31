@@ -79,7 +79,7 @@ const imageCards = [
 
 export default function AboutSection() {
     return (
-        <section className="relative overflow-hidden bg-[#FDFCFA] px-5 py-12 sm:px-8 lg:px-14 lg:py-15">
+        <section className="relative overflow-hidden bg-[#FDFCFA] px-4 py-12 sm:px-8 lg:px-14 lg:py-15">
             <div className="mx-auto grid max-w-[1300px] grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
                 {/* LEFT CONTENT */}
                 <motion.div

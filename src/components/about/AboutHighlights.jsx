@@ -53,7 +53,7 @@ const fadeUp = {
 
 export default function AboutHighlights() {
     return (
-        <section className="relative overflow-hidden bg-[#FDFCFA] py-16 sm:py-20 lg:py-24">
+        <section className="relative overflow-hidden bg-[#FDFCFA] py-10 sm:py-12 lg:py-15">
 
             <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
 

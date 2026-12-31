@@ -90,7 +90,7 @@ export default function ProductsGrid({
                 </div>
 
                 {/* Products Grid */}
-                <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4 lg:gap-6">
+                <div className="grid grid-cols-1 gap-3 sm:gap-5 md:grid-cols-3 lg:grid-cols-4 lg:gap-6">
                     {filteredProducts.map((product, index) => (
                         <Link href={`/${product?.slug}`}
                             className="group relative isolate aspect-[4/4] min-w-0 overflow-hidden rounded-2xl bg-[#153D43] shadow-md transition-all duration-500 hover:-translate-y-1 hover:shadow-xl"

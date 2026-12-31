@@ -189,7 +189,7 @@ export default function ProductDetail() {
       <section className="relative flex min-h-[145px] items-center overflow-hidden bg-[#062D27] sm:min-h-[250px]">
         <div className="absolute inset-0 bg-[url('/product-banner.webp')] bg-cover bg-center opacity-90" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#062D27] via-[#062D27]/20 to-transparent" />
-        <div className="relative z-10 mx-auto w-full max-w-[1450px] px-5 pt-20 sm:px-8 lg:px-12">
+        <div className="relative z-10 mx-auto w-full max-w-[1450px] px-5 pt-22 pb-5 sm:px-8 lg:px-12">
           <div className="mb-5 flex flex-wrap items-center gap-2 text-[10px] font-medium text-white/75 sm:text-xs">
             <Link href="/" className="hover:text-[#8BC66A]">Home</Link>
             <ChevronRight size={12} />
@@ -271,7 +271,7 @@ export default function ProductDetail() {
                     type="button"
                     onClick={() => setPicked(v.slug)}
                     aria-pressed={v.slug === variant.slug}
-                    className={`rounded-lg border px-4 py-2 text-xs font-bold transition ${v.slug === variant.slug ? "border-[#076B15] bg-[#076B15] text-white" : "border-[#153D43]/20 bg-white text-[#153D43] hover:border-[#076B15]"}`}
+                    className={`rounded-lg border px-1 sm:px-4 py-2 text-[12px]! sm:text-xs! font-bold transition ${v.slug === variant.slug ? "border-[#076B15] bg-[#076B15] text-white" : "border-[#153D43]/20 bg-white text-[#153D43] hover:border-[#076B15]"}`}
                   >
                     {v.name}
                   </button>
@@ -296,7 +296,8 @@ export default function ProductDetail() {
               <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border-2 border-[#076B15] px-4 text-xs font-bold text-[#076B15]! transition hover:bg-[#076B15] hover:text-white!">
                 <FaWhatsapp size={20} /> Enquire on WhatsApp
               </a>
-              <a href={product.tds || whatsappLink} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#153D43]/20 bg-white px-4 text-xs font-bold text-[#153D43] transition hover:border-[#076B15] hover:text-[#076B15]">
+
+              <a href={product.tds || whatsappLink} target="_blank" rel="noopener noreferrer" className="inline-flex flex-1 min-h-12 items-center justify-center gap-2 rounded-xl border border-[#153D43]/20 bg-white px-4 text-xs font-bold text-[#153D43] transition hover:border-[#076B15] hover:text-[#076B15]">
                 <Download size={16} /> {product.tds ? "Download TDS" : "Request TDS"}
               </a>
             </div>

@@ -117,7 +117,7 @@ export default function IndustriesSection() {
     useEffect(() => {
         timerRef.current = setInterval(() => {
             setActive((prev) => wrap(prev + 1));
-        }, 3500);
+        }, 5000);
 
         return () => clearInterval(timerRef.current);
     }, []);
@@ -157,7 +157,7 @@ export default function IndustriesSection() {
                         INDUSTRIES WE SERVE
                     </span>
 
-                    <h2 className="industry-title text-[38px] font-bold leading-[1.1] tracking-[-2px] text-[#153D43] sm:text-5xl lg:text-[67px] lg:tracking-[-2.8px]">
+                    <h2 className="industry-title text-[35px] font-bold leading-[1.1] tracking-[-2px] text-[#153D43] sm:text-5xl lg:text-[67px] lg:tracking-[-2.8px]">
                         Powering Industries.
                         <span className="block text-[#0E4A63]">
                             Driving Performance.
@@ -171,8 +171,8 @@ export default function IndustriesSection() {
                 </div>
 
                 {/* Expandable cards */}
-                <div className="industry-carousel flex w-full justify-center overflow-visible py-4">
-                    <div className="flex min-h-[340px] w-full items-stretch justify-center gap-[7px] sm:min-h-[390px] sm:gap-3">
+                <div className="industry-carousel flex w-full justify-center overflow-hidden py-4">
+                    <div className="flex min-h-[340px] w-full items-stretch justify-center gap-3 sm:min-h-[390px] sm:gap-3">
 
                         <AnimatePresence initial={false} mode="popLayout">
 
@@ -186,18 +186,18 @@ export default function IndustriesSection() {
                                         key={item.title}
                                         initial={{
                                             opacity: 0,
-                                            scale: 0.85,
+                                            scale: 0.95,
                                         }}
                                         animate={{
                                             opacity: 1,
                                             scale: 1,
                                             width: isActive
-                                                ? "min(600px, calc(100vw - 200px))"
+                                                ? "min(600px, calc(140vw - 200px))"
                                                 : "clamp(150px, 9vw, 150px)",
                                         }}
                                         exit={{
                                             opacity: 0,
-                                            scale: 0.85,
+                                            scale: 0.95,
                                         }}
                                         transition={{
                                             width: {
@@ -216,6 +216,7 @@ export default function IndustriesSection() {
                                         className={`relative h-[340px] shrink-0 cursor-pointer overflow-hidden rounded-xl bg-[#e8ece6] shadow-[0_15px_40px_rgba(21,61,67,0.10)] sm:h-[390px] sm:rounded-2xl ${isActive
                                             ? "z-10 shadow-[0_25px_60px_rgba(14,74,99,0.16)]"
                                             : "z-0"
+                                            } ${!isActive ? "hidden sm:block" : "block w-full sm:w-auto"
                                             }`}
                                     >
 

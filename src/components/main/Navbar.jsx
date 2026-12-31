@@ -125,6 +125,8 @@ export default function Navbar({ links = LINKS, logoSrc = "/logo.jpeg", contactH
                     <Slope scrolled={scrolled} />
                 </div>
 
+                <div className="lg:hidden flex bg-white h-[68px] w-full"></div>
+
                 {/* CENTER NAVIGATION */}
                 <div className="hidden h-[65px] flex-1 flex-col items-center justify-center lg:flex">
                     <ul className="flex items-center justify-center gap-7 xl:gap-[42px]">
